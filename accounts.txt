@@ -1,0 +1,4 @@
+1 admin admin123 ADMIN 1
+2 krishna krishna1234 STUDENT 1
+3 ram ram123 INSTRUCTOR 1
+4 sita sita123 INSTRUCTOR 1

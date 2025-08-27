@@ -1,0 +1,3 @@
+1 AI101 3 100 1 AI Intro
+2 MG101 4 100 1 Maths for AI and ML
+3 MG201 4 100 0 Advanced Mathematics
